@@ -1,1 +1,1 @@
-**KonFoo** is a Python library for decoding byte streams. KonFoo helps you to decode a byte stream from any data provider into a meaningful representation by just declaring how the different parts of a byte stream should be represented. 
+**KonFoo** is a Python library for decoding byte streams. KonFoo helps you to decode a byte stream from any data provider into a meaningful representation by just declaring how the different parts of a byte stream should be represented. You can store the representation as an *INI* file to analyse the byte stream data.
