@@ -8,7 +8,7 @@ KEPs live on the GitHub wiki for the KonFoo project (i.e., right here). All KEPs
 
 |KEP 0| KonFoo Enhancement Proposals|
 |------|---------------------------|
-|Authors| Jochen Gerhaeusser |
+|Authors| Jochen Gerhäußer |
 |Status| Implemented |
 |Discussion| https://github.com/JoeVirtual/Konfoo/issues/9999 |
 |Implementation| |
