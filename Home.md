@@ -12,5 +12,5 @@ After decoding (reading) the byte stream provided by the data `provider` the bui
 
 ## KonFoo Enhancement Proposals
 
-* [KEP 0: KonFoo Enhancement Proposals](https://github.com/JoeVirtual/KonFoo/wiki/KEP-0:-KonFoo -Enhancement-Proposals)
+* [KEP 0: KonFoo Enhancement Proposals](https://github.com/JoeVirtual/KonFoo/wiki/KEP-0:-KonFoo-Enhancement-Proposals)
 
